@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "hr-system-2025",
+  "private_key_id": "b3d60c1aa5df1bbc4306998fc704c7758d738f07",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcwggSjAgEAAoIBAQClsABe7JRc/BZu\njhvdGVYhoR3aul2jHhnsMeHz+d9UgTarVRn7IUABrTyVOY95zNy3BJZcZGBCc68l\nKBs4FgovJOlaX6c5i+fbHe1/hOBJ9+bPfV0wCM/CERrXrDBqZZEj25Pu6diHuaYx\ndz+lVoOv/1eP8oAbgjkLmK5AoP+gRHWSRKXWta53otf0Oarj8FLdo64rVz0hRUec\nV6oHTAwHnbml3jDugyTeWQ5pT4NlrAM20JC1+g7jps+nToM9VVYbqtXE7Z+2bX80\n0RT2cqaja/7gaFRh+jdB9Q5jczqXRR0PwNyfBXZ5owl4/laBvnKyRpADOUHXSLuy\ncI9vMfiFAgMBAAECggEADQSvLXDZQhUXOMiMV+r4YYa57x2wOHN9Be9FbwNgZiYL\nmEVaLT6HkO9+UHCdXVdDYFNJR9PQhxLKiC4xNU7wrejwjNvx1QuxGVOt/X8Alc9B\n9hDw6X1HwFp9CW/LaLtiPrcEq0OkcnBGe/cqq7WzKHj09afQI66FB5bk2h8hoVif\nQDz6rxFwpE8hAJ3OOXQ3656y1EN/utgGN/XHiT834o3uso0Caqp6jkHV7FB0/crg\nicj1YCpRC4fUaoz1979J5yRiHN0aIsWJBwHIU4okwjZJBcv5H+n9mq/b4S/OUtyW\nz8mlqdWq8ylHNhe8ab4zgNrTkQ8qUamU8n3Uo8ySAQKBgQDbwkoXOnHulAR3kvub\nN+yE9q1dCeJHHFtcqRRh1ad6Q8qL9Koavu/FmguH+DCMHfvrj2nOYXNTRhDqyjPs\nl57Bsq8Q9xOD4zzJpTJgO8AtFGnVPTKBAzDyt/hM75izAXKYkawe1EscIO6946lh\nNQ9McKZor9BDJiRpBFWdaFrD9QKBgQDBAvEhstzBD8bx9WL5b7R09AXnuEbCZdZg\naVHj4ksGm12n5rYo5RdJ4sZ9YuIupnwS6iTpYjJbE4hfxhmiejuaDmNhC++AuEtM\n3fbEo4GsQBu4nULfG9Bq4qw42XyxFK7nkptuNQTi/SaWpsBZ2XrrcMW3o1lQ2LhY\nLaK+gc8YUQKBgQCKMhMfqlxNWP26KE9bW/672thIoteOOnHlwloT8CTiyVDNVG3I\nZfwoemf3+IanBpAOoWA7LaM1YeFvlPq0NODcFD7tX0MBdFwcvmsAg3KlpqmrNFHX\nOaeFa1WVJDMVlrp24VypAn29UaRw+4Lfo1tciZbMTIuePpU1CUnBtAcoJQKBgGp3\nq/mxx1H72PspKBJ+CuYkoYlDvkyHjmyaTCDPeCFJ3Ky8eCkwzdrk7CbIQAoJrhFk\n9T2D/FD/AlAKX6Ofl3cQjsM+qTuw7WCWZAPuSZ5xspjwrq2RkzMSnHuzhLPNu/lj\nhreRKYPorruVei9V5xcumvIEekU9dtq1ObuqsUkxAoGAH5Og44PNsJgiFY3JRWC2\n7LZOICQwuINdvimlUyWqVAJ9n59xgMvt+zUXTbb//lzlJhSP/wPOdNS+LnwKlXoT\nSq+mTwFv7c9RRXIhSiObn0OfUWdvtywkPEY/ANzOa3kOT4TotMpY6uhchnd8T4E7\niiefV7WbxtRXvWnWxmTZhGM=\n-----END PRIVATE KEY-----\n",
+  "client_email": "sivarajthomas005@hr-system-2025.iam.gserviceaccount.com",
+  "client_id": "106593177897308501376",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/sivarajthomas005%40hr-system-2025.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}
